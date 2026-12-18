@@ -1,0 +1,150 @@
+:root {
+    --brand: #0639A5;
+    --dark: #14213D;
+    --light: #E8F6FF;
+    --white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: #333333;
+    background-color: var(--light);
+}
+
+h1, h2, h3 {
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: var(--brand);
+}
+
+header {
+    background-color: var(--dark);
+    color: var(--white);
+    text-align: center;
+    padding: 24px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    position: sticky;
+    top: 0;
+    background-color: var(--brand);
+    padding: 16px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 8px 16px;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+main {
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 24px;
+    background-color: var(--white);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.card {
+    padding: 16px;
+    border: 1px solid #DDDDDD;
+    background-color: var(--light);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #DDDDDD;
+}
+
+th {
+    background-color: var(--brand);
+    color: var(--white);
+}
+
+form {
+    max-width: 600px;
+    margin: 24px auto;
+    padding: 16px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #999999;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--brand);
+}
+
+footer {
+    background-color: var(--dark);
+    color: var(--white);
+    text-align: center;
+    padding: 24px;
+}
+
+@media (min-width: 768px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
