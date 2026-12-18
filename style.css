@@ -13,6 +13,7 @@ body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1rem;
+    line-height: 1.5;
     color: #333333;
     background-color: var(--light);
 }
@@ -45,6 +46,7 @@ nav {
     gap: 16px;
     position: sticky;
     top: 0;
+    z-index: 100;
     background-color: var(--brand);
     padding: 16px;
 }
@@ -66,6 +68,26 @@ main {
     margin: 24px auto;
     padding: 24px;
     background-color: var(--white);
+}
+
+main a:link {
+    color: var(--brand);
+}
+
+main a:visited {
+    color: #663399;
+}
+
+main a:hover {
+    color: var(--dark);
+}
+
+main a:focus {
+    outline: 2px solid var(--brand);
+}
+
+main a:active {
+    color: red;
 }
 
 img {
@@ -107,6 +129,10 @@ th {
     color: var(--white);
 }
 
+tr:hover {
+    background-color: var(--light);
+}
+
 form {
     max-width: 600px;
     margin: 24px auto;
@@ -130,11 +156,30 @@ textarea:focus {
     outline: 2px solid var(--brand);
 }
 
+button,
+input[type="submit"] {
+    background-color: var(--brand);
+    color: var(--white);
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: var(--dark);
+}
+
 footer {
     background-color: var(--dark);
     color: var(--white);
     text-align: center;
     padding: 24px;
+}
+
+iframe {
+    width: 100%;
+    max-width: 100%;
 }
 
 @media (min-width: 768px) {
