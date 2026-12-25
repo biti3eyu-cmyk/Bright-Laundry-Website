@@ -1,7 +1,7 @@
 :root {
     --brand: #0639A5;
     --dark: #14213D;
-    --light: #E8F6FF;
+    --light: #B7D4F5;
     --white: #FFFFFF;
 }
 
@@ -67,7 +67,7 @@ main {
     max-width: 1000px;
     margin: 24px auto;
     padding: 24px;
-    background-color: var(--white);
+    background-color: var(--light);
 }
 
 main a:link {
@@ -106,7 +106,7 @@ img {
 .card {
     padding: 16px;
     border: 1px solid #DDDDDD;
-    background-color: var(--light);
+   background-color: #E8F1FC;
     transition: transform 0.3s ease;
 }
 
