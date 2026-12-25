@@ -106,7 +106,7 @@ img {
 .card {
     padding: 16px;
     border: 1px solid #DDDDDD;
-   background-color: #E8F1FC;
+    background-color: #E8F1FC;
     transition: transform 0.3s ease;
 }
 
@@ -137,6 +137,7 @@ form {
     max-width: 600px;
     margin: 24px auto;
     padding: 16px;
+    border: 1px solid #DDDDDD;
 }
 
 label {
